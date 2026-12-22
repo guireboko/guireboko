@@ -2,9 +2,9 @@
 
 I'm a developer in São Paulo with a degree in systems analysis and development. I work in information security, and I build open source tools for web developers, mostly in TypeScript, about things that are easy to break and hard to notice.
 
-**[Walk around my backyard](https://guireboko.github.io/quintal/)**: every tool below has a playable spot there, and you can leave a message that becomes a firefly.
+**[Walk around my backyard](https://guireboko.github.io/quintal/)**: each of the web tools below has a playable spot there, and you can leave a message that becomes a firefly.
 
-## Tools
+## Web tools
 
 | | What it does | Why the name |
 |---|---|---|
@@ -14,6 +14,13 @@ I'm a developer in São Paulo with a degree in systems analysis and development.
 | **[emenda-soneto](https://github.com/guireboko/emenda-soneto)** | Finds ESLint autofixes that break code | "The fix came out worse than the sonnet" |
 | **[pirilampo](https://github.com/guireboko/pirilampo)** | Accessibility checks for Starlight docs at build time | A firefly, a small light on the dark spots |
 | **[telefone-sem-fio](https://github.com/guireboko/telefone-sem-fio)** | Tells readers when a translated page is out of date | The children's game of telephone |
+
+## PostgreSQL
+
+| | What it does | Why the name |
+|---|---|---|
+| **[cabo-de-guerra](https://github.com/guireboko/cabo-de-guerra)** | Shows what happens when transactions run at the same time. [Try it](https://guireboko.github.io/cabo-de-guerra/) | Tug of war |
+| **[ensaio-geral](https://github.com/guireboko/ensaio-geral)** | Rehearses migrations in memory, with rows in the tables | A dress rehearsal |
 
 They are young projects, built with AI assistance. Each one has tests on Linux and Windows and a list of what it can't do. Bug reports are very welcome.
 
