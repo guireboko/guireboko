@@ -2,6 +2,8 @@
 
 I'm a developer in São Paulo with a degree in systems analysis and development. I work in information security, and I build open source tools for web developers, mostly in TypeScript, about things that are easy to break and hard to notice.
 
+**[Walk around my backyard](https://guireboko.github.io/quintal/)**: every tool below has a playable spot there, and you can leave a message that becomes a firefly.
+
 ## Tools
 
 | | What it does | Why the name |
@@ -22,4 +24,4 @@ They are young projects, built with AI assistance. Each one has tests on Linux a
 
 ---
 
-**Em português:** sou formado em Análise e Desenvolvimento de Sistemas e moro em São Paulo. Trabalho com segurança da informação e faço ferramentas abertas para quem desenvolve para a web, com nomes tirados do folclore e dos ditados brasileiros. Pode abrir issue em português.
+**Em português:** sou formado em Análise e Desenvolvimento de Sistemas e moro em São Paulo. Trabalho com segurança da informação e faço ferramentas abertas para quem desenvolve para a web, com nomes tirados do folclore e dos ditados brasileiros. Pode abrir issue em português. Aproveite e [passeie pelo meu quintal](https://guireboko.github.io/quintal/).
