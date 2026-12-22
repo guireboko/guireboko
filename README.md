@@ -1,6 +1,6 @@
 <img src="assets/cena.svg" width="100%" alt="Guilherme Rebouças. Small tools for the web, with Brazilian names. A field at dusk with a tortoise up in a tree, fireflies, a hopping red cap and two tin cans on a string.">
 
-I'm a systems development student in São Paulo. I build open source tools for web developers, mostly in TypeScript, about things that are easy to break and hard to notice.
+I'm a developer in São Paulo with a degree in systems analysis and development. I work in information security, and I build open source tools for web developers, mostly in TypeScript, about things that are easy to break and hard to notice.
 
 ## Tools
 
@@ -22,4 +22,4 @@ They are young projects, built with AI assistance. Each one has tests on Linux a
 
 ---
 
-**Em português:** sou estudante de Análise e Desenvolvimento de Sistemas em São Paulo. Faço ferramentas abertas para quem desenvolve para a web, com nomes tirados do folclore e dos ditados brasileiros. Pode abrir issue em português.
+**Em português:** sou formado em Análise e Desenvolvimento de Sistemas e moro em São Paulo. Trabalho com segurança da informação e faço ferramentas abertas para quem desenvolve para a web, com nomes tirados do folclore e dos ditados brasileiros. Pode abrir issue em português.
