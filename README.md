@@ -37,6 +37,8 @@ They are young projects, built with AI assistance. Each one has tests on Linux a
 
 ## Elsewhere
 
+- [Cadê a Vaga](https://cade-a-vaga.vercel.app): send your CV and see job openings in Brazil that match it. The CV never leaves your device
+- **Opa, Mudou!**: a Chrome extension that watches a page and plays a sound when it changes. Not in the store yet
 - [Interactive 3D portfolio](https://reboko-neural-portifolio.vercel.app), made with React and Three.js
 - [Contributions to other projects](https://github.com/search?q=author%3Aguireboko+type%3Apr+-user%3Aguireboko&type=pullrequests)
 
