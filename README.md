@@ -1,6 +1,6 @@
 <img src="assets/cena.svg" width="100%" alt="Guilherme Rebouças. Small tools for the web, with Brazilian names. A field at dusk with a tortoise up in a tree, fireflies, a hopping red cap and two tin cans on a string.">
 
-I'm a developer in São Paulo with a degree in systems analysis and development. I work in information security, and I build open source tools for web developers, mostly in TypeScript, about things that are easy to break and hard to notice.
+I'm a developer at SAE and a junior information security analyst at Stefanini, in São Paulo. I also build open source tools, mostly in TypeScript, for web developers and people who use PostgreSQL. They look for things that are easy to break and hard to notice.
 
 **[Walk around my backyard](https://guireboko.github.io/quintal/)**: each of the web tools below has a playable spot there, and you can leave a message that becomes a firefly.
 
@@ -31,4 +31,4 @@ They are young projects, built with AI assistance. Each one has tests on Linux a
 
 ---
 
-**Em português:** sou formado em Análise e Desenvolvimento de Sistemas e moro em São Paulo. Trabalho com segurança da informação e faço ferramentas abertas para quem desenvolve para a web, com nomes tirados do folclore e dos ditados brasileiros. Pode abrir issue em português. Aproveite e [passeie pelo meu quintal](https://guireboko.github.io/quintal/).
+**Em português:** sou desenvolvedor na SAE e Analista de Segurança da Informação Jr. na Stefanini, em São Paulo. Também faço ferramentas abertas para quem desenvolve para a web ou usa PostgreSQL, com nomes tirados do folclore e dos ditados brasileiros. Pode abrir issue em português. Aproveite e [passeie pelo meu quintal](https://guireboko.github.io/quintal/).
